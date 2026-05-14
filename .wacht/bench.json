@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "client": "cursor",
+  "skillsSource": "wacht-platform/bench",
+  "docsMcpUrl": "https://wacht.dev/docs/mcp",
+  "machineApiUrl": "https://machine.wacht.dev",
+  "openApiUrl": "https://wacht.dev/docs/openapi/platform-api.json",
+  "oauth": {
+    "issuer": "https://m2ma.wacht.dev",
+    "clientId": "oc_SCoNL5oNiIiELWFhknqQsUvQ9FDrfMBC",
+    "redirectUri": "http://127.0.0.1:37819/callback",
+    "scopes": [
+      "read",
+      "write"
+    ]
+  },
+  "project": {
+    "packageManager": "unknown",
+    "frameworks": [
+      "Next.js"
+    ],
+    "suggestedSkills": [
+      "wacht",
+      "wacht-setup",
+      "wacht-nextjs-patterns"
+    ]
+  }
+}

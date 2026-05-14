@@ -1,0 +1,6 @@
+{
+  "ticket_type": "agent_access",
+  "agent_ids": ["70674785595558539"],
+  "actor_id": "<actor_id>",
+  "expires_in": 900
+}
